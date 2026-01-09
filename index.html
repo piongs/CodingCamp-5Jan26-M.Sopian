@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Data Siswa - Sopian</title>
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="text-center py-6">
+        <h1 class="text-3xl font-bold">Form Data Siswa - Sopian</h1>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-3xl mx-auto bg-white p-6 rounded shadow">
+
+        <!-- Form -->
+        <section>
+            <h2 class="text-xl font-semibold mb-4">Input Data Siswa</h2>
+
+            <form class="grid grid-cols-1 gap-3">
+                <input type="text" id="nama" placeholder="Nama Siswa" class="border p-2 rounded">
+                <input type="text" id="kelas" placeholder="Kelas" class="border p-2 rounded">
+                <input type="number" id="umur" placeholder="Umur" class="border p-2 rounded">
+
+                <select id="jenisKelamin" class="border p-2 rounded">
+                    <option value="">Pilih Jenis Kelamin</option>
+                    <option value="Laki-laki">Laki-laki</option>
+                    <option value="Perempuan">Perempuan</option>
+                </select>
+
+                <input type="date" id="tanggal" class="border p-2 rounded">
+            </form>
+
+            <button onclick="simpanData()"
+                class="mt-4 bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded">
+                Simpan Data
+            </button>
+        </section>
+
+        <!-- Table -->
+        <section class="mt-8">
+            <h2 class="text-xl font-semibold mb-3">Data Siswa</h2>
+
+            <table class="w-full border text-center">
+                <thead class="bg-gray-200">
+                    <tr>
+                        <th class="border p-2">Nama</th>
+                        <th class="border p-2">Kelas</th>
+                        <th class="border p-2">Umur</th>
+                        <th class="border p-2">Jenis Kelamin</th>
+                        <th class="border p-2">Tanggal</th>
+                        <th class="border p-2">Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelSiswa">
+                    <tr>
+                        <td colspan="6" class="p-3 text-gray-500">Belum ada data</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-4 text-sm text-gray-500">
+        © 2026 Mini Project Sopian
+    </footer>
+
+    <!-- JS External -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
